@@ -1,0 +1,1 @@
+{"name":"Weather","short_name":"Weather","description":"Live conditions and a 5-day forecast for any city.","id":"./","start_url":"./","scope":"./","display":"standalone","theme_color":"#1b2b4a","background_color":"#1b2b4a","lang":"en","categories":["weather"],"icons":[{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
